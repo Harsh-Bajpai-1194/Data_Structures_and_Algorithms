@@ -3,7 +3,7 @@ class Solution:
         items.sort(key=lambda x: x[1])
         mx = max(factor for factor, _ in items)
         freq = [0] * (mx + 1)
-        for factor, _ in items:
+        for factor, i in items:
             freq[factor] += 1
         for i in range(1, mx + 1):
             if freq[i] > 0:
