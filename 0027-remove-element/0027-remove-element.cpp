@@ -1,18 +1,16 @@
 class Solution {
 public:
     int removeElement(vector<int>& nums, int val) {
-        int i=0,temp;
+        int i=0;
         int j=nums.size()-1;
-        while(i<=j)
-        {
-            if (nums[i]==val)
-            {
-                temp=nums[i];
+        while (i<=j) {
+            if (nums[i]==val) {
                 nums[i]=nums[j];
-                nums[j]=temp;
                 j=j-1;
             }
-            else i=i+1;
+            else {
+                i++;
+            }
         }
         return i;
     }
