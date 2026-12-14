@@ -1,4 +1,25 @@
-class Solution(object):
+import heapq
+class Solution:
+    def networkDelayTime(self, times: list[list[int]], n: int, k: int) -> int:
+        adj = [[] for i in range(n + 1)]
+        for u, v, w in times:
+            adj[u].append((v, w))
+        dist = [float('inf')] * (n + 1)
+        dist[k] = 0
+        pq = [(0, k)]
+        while pq:
+            d, u = heapq.heappop(pq)
+            if d > dist[u]:
+                continue
+            for v, w in adj[u]:
+                nd = d + w
+                if nd < dist[v]:
+                    dist[v] = nd
+                    heapq.heappush(pq, (nd, v))
+        res = max(dist[1:])
+        return res if res != float('inf') else -1
+        
+class Solution1(object):
     def networkDelayTime(self, times, n, k):
         """
         :type times: List[List[int]]
