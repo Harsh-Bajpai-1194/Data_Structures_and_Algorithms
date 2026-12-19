@@ -1,14 +1,12 @@
-class Solution(object):
-    def addDigits(self, num):
-        """
-        :type num: int
-        :rtype: int
-        """
-        i,sum=1,0
-        while(sum>9 or i):
-            sum=0
-            while(num!=0):
-                sum+=num%10
-                num//=10
-            if (sum<10): return sum
-            else: num=sum
+class Solution:
+    def addDigits(self, num: int) -> int:
+        num1=num
+        n=len(str(num))
+        digit_sum=0
+        while(num1>=10):
+            digit_sum=0
+            while(num1>0):
+                digit_sum=digit_sum+num1%10
+                num1=num1//10
+            num1=digit_sum
+        return num1
