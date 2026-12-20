@@ -1,14 +1,14 @@
-class Solution(object):
-    def countBinarySubstrings(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
-        ans, prev, cur = 0, 0, 1
-        for i in xrange(1, len(s)):
-            if s[i-1] != s[i]:
-                ans += min(prev, cur)
-                prev, cur = cur, 1
+class Solution:
+    def countBinarySubstrings(self, s: str) -> int:
+        previous = 0
+        current_element = 1
+        num = 0
+        # loop 
+        for i in range(1, len(s)):
+            if s[i] == s[i-1]:
+                current_element = current_element + 1
             else:
-                cur += 1
-        return ans + min(prev, cur)
+                num = num + min(previous, current_element)
+                previous = current_element
+                current_element = 1
+        return num + min(previous, current_element)
