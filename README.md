@@ -501,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -2029,6 +2030,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harsh-Bajpai-1194/Data_Structures_and_Algorithms/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
